@@ -24,7 +24,5 @@ Python · Pandas · NumPy · TensorFlow · Excel · LaTeX · Git · Linux
 
 ## Contact
 
-[LinkedIn](www.linkedin.com/in/hellen-castillo-5a2a75458/)
-
-
-fercastilloc11@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/hellen-castillo-5a2a75458/)
+- [Email](mailto:fercastilloc11@gmail.com)
