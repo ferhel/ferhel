@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Hellen
 
-<!--
-**ferhel/ferhel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Chemistry undergraduate at Universidad Central de Venezuela (UCV), interested in scientific computing, data analysis and applied artificial intelligence.
 
-Here are some ideas to get you started:
+I combine scientific training with hands-on experience in administrative operations, financial data management and process automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+- [NeuroMe](https://github.com/ferhel/NeuroMe) — Computer vision and sign language recognition.
+- [Scientific Computing](https://github.com/ferhel/Laboratorio_de_fisica_I) — Experimental data analysis and laboratory automation.
+- [DataClean](https://github.com/ferhel/democlean) — Browser-based CSV cleaning tool.
+- [NEXUS](https://github.com/ferhel/NEXUS) — AI-assisted educational technology prototype.
+
+## Technical Skills
+
+Python · Pandas · NumPy · TensorFlow · Excel · LaTeX · Git · Linux
+
+## Research Interests
+
+- Computational chemistry
+- Scientific data analysis
+- Applied machine learning
+- Process automation
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/)
+fercastilloc11@gmail.com
